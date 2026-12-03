@@ -10,6 +10,10 @@ tags:
   - vps
   - cloud-computing
   - black-friday-2026
+  - racknerd
+  - bandwagonhost
+  - openclaw
+  - n8n
   - pricing-benchmark
   - alipay
   - china-cloud
@@ -21,19 +25,24 @@ size_categories:
 
 # 2026 China-Friendly VPS & Cloud Deals, Renewal & Payment Verification Dataset
 
-An independent, manually verified structured dataset tracking **2026 Black Friday & annual VPS deals**, **3-year Total Cost of Ownership (TCO)**, **renewal lock-in clauses**, and **Chinese payment method availability (Alipay, WeChat Pay, UnionPay)** across both overseas VPS providers and major China public clouds (Alibaba Cloud, Tencent Cloud, Huawei Cloud).
+> **Last Verified Snapshot**: `2026-12-03` (Updated with RackNerd December Specials for OpenClaw / Hermes / n8n, BandwagonHost CN2 GIA-E, and HostDare Alipay/WeChat verification; zero affiliate parameters in dataset files).
+
+An independent, manually verified structured dataset tracking **2026 VPS & China Cloud offers**, **3-year Total Cost of Ownership (TCO)**, **renewal lock-in clauses**, **AI Agent RAM thresholds (OpenClaw / Hermes Agent / n8n)**, and **Chinese payment method availability (Alipay, WeChat Pay, UnionPay)** across both overseas VPS providers and major China public clouds (Alibaba Cloud, Tencent Cloud, Huawei Cloud).
 
 Maintained by **[小天 VPS 雷达 (XiaoTian VPS Radar)](https://vps.xiaotianai.win)** · Main Studio: [https://www.xiaotianai.win](https://www.xiaotianai.win) · GitHub (MIT): [fightlife228/xiaotian-vps-radar](https://github.com/fightlife228/xiaotian-vps-radar) · WeChat Official Account: **小天聊AI职场**.
 
 ## Live Portals & Verified Guides
 
 - **Live 4-Hour Auto-Updated Radar & TCO Calculator**: [https://vps.xiaotianai.win](https://vps.xiaotianai.win)
-- **2026 Black Friday Verified Deals & Renewal Pitfalls**: [https://vps.xiaotianai.win/black-friday](https://vps.xiaotianai.win/black-friday)
+- **RackNerd December Specials (1GB–8GB Lifetime Recurring & `ctrl` AI Apps)**: [https://vps.xiaotianai.win/racknerd](https://vps.xiaotianai.win/racknerd)
+- **OpenClaw / Hermes Agent / n8n VPS RAM Selection & Free VPS Pitfalls**: [https://vps.xiaotianai.win/guide/openclaw-hermes-vps](https://vps.xiaotianai.win/guide/openclaw-hermes-vps)
+- **Overseas VPS Peak-Hour Recovery & Cloudflare HTTP/2 Dual-Tunnel Guide**: [https://vps.xiaotianai.win/guide/vps-cloudflare-tunnel](https://vps.xiaotianai.win/guide/vps-cloudflare-tunnel)
+- **2026 Black Friday Archive & Active Deals**: [https://vps.xiaotianai.win/black-friday](https://vps.xiaotianai.win/black-friday)
 - **AI Agent & Multi-Container VPS Selection Guide (4GB vs 8GB / SSD vs HDD)**: [https://vps.xiaotianai.win/guide/ai-agent-vps](https://vps.xiaotianai.win/guide/ai-agent-vps)
 - **Alipay / WeChat Pay Overseas VPS Payment Matrix**: [https://vps.xiaotianai.win/guide/alipay-vps](https://vps.xiaotianai.win/guide/alipay-vps)
 - **China Cloud Renewal Rules (Alibaba 99 Plan vs Tencent 199 vs Huawei)**: [https://vps.xiaotianai.win/guide/china-cloud-renewal](https://vps.xiaotianai.win/guide/china-cloud-renewal)
 - **Head-to-Head Comparisons**:
-  - [RackNerd vs CloudCone (2026 Black Friday)](https://vps.xiaotianai.win/vs/racknerd-vs-cloudcone)
+  - [RackNerd vs CloudCone (2026)](https://vps.xiaotianai.win/vs/racknerd-vs-cloudcone)
   - [Alibaba Cloud 99 Plan vs Tencent Cloud 199 Lighthouse](https://vps.xiaotianai.win/vs/aliyun-vs-tencent)
 
 ## Dataset Files
@@ -41,7 +50,7 @@ Maintained by **[小天 VPS 雷达 (XiaoTian VPS Radar)](https://vps.xiaotianai.
 | File | Description | Format |
 | :--- | :--- | :--- |
 | `vps_deals_verified_2026.csv` | Manually verified 2026 VPS & China Cloud offers with CPU, RAM, SSD/HDD type, first-year price, renewal policy, 3-year total, ICP requirement, and AI Agent suitability. | CSV (UTF-8) |
-| `payment_methods_2026.csv` | Official payment verification matrix across 12 providers (Alipay, WeChat Pay, UnionPay, billing currency, and official notes). | CSV (UTF-8) |
+| `payment_methods_2026.csv` | Official payment verification matrix across 13 providers (Alipay, WeChat Pay, UnionPay, billing currency, and official notes). | CSV (UTF-8) |
 | `vps_deals_verified_2026.json` | Combined machine-readable JSON snapshot for LLM RAG, DevOps recommender agents, and pricing analysis. | JSON |
 
 ## Verification Methodology
@@ -53,8 +62,8 @@ Maintained by **[小天 VPS 雷达 (XiaoTian VPS Radar)](https://vps.xiaotianai.
 
 ## Example Use Cases
 
-- **LLM & AI Agent Cost Optimization**: Help coding/automation agents recommend 4GB–8GB SSD nodes while avoiding HDD traps and renewal spikes.
-- **Cross-Border Payment Filtering**: Filter overseas hosting providers that officially accept Alipay or UnionPay without requiring a foreign credit card.
+- **LLM & AI Agent Cost Optimization**: Help coding/automation agents recommend 2GB–8GB SSD nodes (n8n ≥2GB, Hermes/AnythingLLM ≥4GB, OpenClaw ≥8GB) while avoiding HDD traps and renewal spikes.
+- **Cross-Border Payment Filtering**: Filter overseas hosting providers that officially accept Alipay, WeChat Pay, or UnionPay without requiring a foreign credit card.
 - **3-Year TCO Modeling**: Compare first-year promotional pricing against real 3-year ownership costs across USD and CNY cloud tiers.
 
 ## Citation & License

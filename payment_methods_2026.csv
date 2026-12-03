@@ -1,9 +1,10 @@
-﻿provider,region,alipay,wechat_pay,unionpay,currency,notes
+provider,region,alipay,wechat_pay,unionpay,currency,notes
 RackNerd,海外VPS,已确认,未确认,待结账核实,USD,官网知识库明确列支付宝；银联仅见较早官方公告，结账核实。
+BandwagonHost (搬瓦工),海外VPS,已确认,未确认,已确认,USD,官方原生支持支付宝、银联、PayPal 与信用卡；22% 循环生态且可无缝切换机房。
 Evoxt,海外VPS,待结账核实,未确认,未确认,USD,官方部署教程列支付宝，但官网价格 FAQ 未列；以实际结算页为准。
 CloudCone,海外VPS,已确认,未确认,未确认,USD,官方说明可通过支付宝充值 Cloud Credits（账户余额）支付。
 GreenCloudVPS,海外VPS,已确认,未确认,已确认,以订单账单为准,官方支付清单列支付宝及银联。
-HostDare,海外VPS,已确认,未确认,已确认,以订单账单为准,官方知识库列支付宝、银联、PayPal 和国际卡。
+HostDare,海外VPS,已确认,已确认,已确认,以订单账单为准,官方知识库列支付宝、微信支付、银联、PayPal 和国际卡。
 Hetzner,海外VPS,官网未列出,未确认,已确认,EUR / USD,官网列卡、PayPal、SEPA、银行转账；UnionPay 可用但不自动扣款。
 netcup,海外VPS,官网未列出,未确认,未确认,EUR,官方支付列表为 PayPal、卡、银行转账、SEPA；未列支付宝。
 Contabo,海外VPS,官网未列出,未确认,未确认,EUR / USD / GBP,官网未列支付宝，货币支持 EUR、USD、GBP。
